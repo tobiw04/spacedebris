@@ -5,6 +5,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 ![Last Update](https://img.shields.io/badge/Last_Update-October_2025-lightgrey?style=flat-square)
 
+Python version:3.12.5
+
+
 ---
 
 ## 🚀 Name
