@@ -3,15 +3,15 @@
 [![Python]([Python Version](https://img.shields.io/badge/Python-3.12.5-blue?style=flat-square))](https://www.python.org/)
 [![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
-![Last Update](https://img.shields.io/badge/Last_Update-October_2025-lightgrey?style=flat-square)
+[Last Update](https://img.shields.io/badge/Last_Update-October_2025-lightgrey?style=flat-square)
 
 
 # Pre installation before running the code
-Python version:3.12.5
+Python version 3.12.5:https://www.python.org/downloads/release/python-3125/ 
 
-Wrapper:
+Jpype-based wrapper: https://gitlab.orekit.org/orekit/orekit_jpype
 
-Orekit version: 12.0.2.0
+Orekit version 12.0.2.0:https://www.orekit.org/news/2024/03/16/orekit-12.0.2-released.html 
 
 
 
